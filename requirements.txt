@@ -1,0 +1,8 @@
+# Age Detection — Python dependencies
+# Install with: pip install -r requirements.txt
+
+tensorflow>=2.13.0          # Keras model loading & inference
+opencv-python>=4.8.0        # Face detection & image I/O
+numpy>=1.24.0               # Array manipulation
+huggingface-hub>=0.20.0     # Download model from HuggingFace
+Pillow>=10.0.0              # Optional: used by some tf utilities
